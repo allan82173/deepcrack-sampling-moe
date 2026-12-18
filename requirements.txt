@@ -1,0 +1,6 @@
+# Python 3.11, DeepCrack U-Net and MoE
+torch==2.10.0
+numpy==2.4.6
+Pillow==13.0.0
+scipy==1.17.1
+scikit-image==0.26.0
